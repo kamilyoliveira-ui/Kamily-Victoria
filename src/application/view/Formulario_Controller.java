@@ -48,7 +48,7 @@ public class Formulario_Controller {
     public int statusForm;
     
     @FXML
-    public void Sair() {
+    protected void Sair() {
     	try {
     		/*PEGA A CENA DA JANELA ATUAL*/
     		Stage stage = (Stage) btn_sair.getScene().getWindow();
@@ -72,9 +72,31 @@ public class Formulario_Controller {
     }
     
     @FXML
-    public void initialize() {//MÉTODO INITIALIZE();
+	protected void init() {//MÉTODO INITIALIZE();
+    	
+
+    	txt_Buscar.setOnAction(e->{carregarDados(txt_Buscar.getText());});
+  
+    	btn_novo.setOnAction(e->{
+    		statusForm = 1;
+    		emEdicao(true);
+    		habilitaCampos(true);
+    		limparCampos();
+    		
+    	});
+    	
+    	btn_editar.setOnAction(e->{
+    		statusForm = 2;
+    		emEdicao(true);
+    		habilitaCampos(true);
+    		
+    	});
     	
     	btn_sair.setOnAction(e->{Sair();});
+    	btn_salvar.setOnAction(e->{Salvar();});
+    	btn_cancelar.setOnAction(e->{carregarDados(null);});
+    	btn_excluir.setOnAction(e->{Excluir();});
+    	
     	
     	Form_Cadastro.sceneProperty().addListener((obs, oldScene, newScene)->{ 
     		if(newScene != null) {
@@ -93,14 +115,14 @@ public class Formulario_Controller {
     	});    
     }
     
-    private void habilitaCampos(boolean status) {
+    protected void habilitaCampos(boolean status) {
     	for(javafx.scene.Node  node: Form_Cadastro.getChildren()) {
     		if(node instanceof TextField) {
     			((TextField) node).setDisable(!status);
     		}
     	}
     }
-    private void limparCampos(){
+    protected void limparCampos(){
     	for(javafx.scene.Node  node: Form_Cadastro.getChildren()) {
     		if(node instanceof TextField) {
     			((TextField) node).clear();
@@ -108,20 +130,25 @@ public class Formulario_Controller {
 }
     }
     
-    private void emEdicao(boolean status) {
+    protected void emEdicao(boolean status) {
     	if(!status) {
     		statusForm = 0;
     	}
     	 btn_novo.setDisable(status);
     	 btn_editar.setDisable(status);
     	 btn_excluir.setDisable(status);
-    	 btn_cancelar.setDisable(status);
-    	 btn_salvar.setDisable(status);
+    	 btn_cancelar.setDisable(!status);
+    	 btn_salvar.setDisable(!status);
     	
     }
     
     protected void carregarDados(String id) {
     	
     }
+    protected void Salvar() {
+    	
+    }
+    protected void Excluir() {
+}
     
 }

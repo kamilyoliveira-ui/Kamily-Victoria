@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.Cursor?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.Blend?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <AnchorPane fx:id="idForm_Principal" prefHeight="374.0" prefWidth="531.0" style="-fx-background-color: #FFFFE0;" VBox.vgrow="ALWAYS">
+         <children>
+            <MenuBar prefHeight="26.0" prefWidth="600.0" style="-fx-background-color: #D11514;">
+              <menus>
+                <Menu mnemonicParsing="false" text="Configurações">
+                  <items>
+                    <MenuItem mnemonicParsing="false" text="Usuarios">
+                           <graphic>
+                              <AnchorPane prefHeight="25.0" prefWidth="25.0" />
+                           </graphic>
+                        </MenuItem>
+                    <MenuItem mnemonicParsing="false" text="Funcionarios" />
+                  </items>
+                </Menu>
+              </menus>
+            </MenuBar>
+            <Text layoutX="207.0" layoutY="81.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Atualizar Cadastro" wrappingWidth="194.17425537109375">
+               <font>
+                  <Font size="22.0" />
+               </font>
+            </Text>
+            <TextField layoutX="170.0" layoutY="121.0" />
+            <Text layoutX="58.0" layoutY="168.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Usuário" wrappingWidth="72.34185791015625">
+               <cursor>
+                  <Cursor fx:constant="DEFAULT" />
+               </cursor>
+               <effect>
+                  <Blend />
+               </effect>
+               <font>
+                  <Font size="13.0" />
+               </font>
+            </Text>
+            <TextField layoutX="170.0" layoutY="234.0" />
+            <TextField layoutX="170.0" layoutY="290.0" />
+            <TextField layoutX="170.0" layoutY="177.0" />
+            <TextField layoutX="350.0" layoutY="121.0" />
+            <TextField layoutX="169.0" layoutY="342.0" />
+            <Text layoutX="170.0" layoutY="117.0" strokeType="OUTSIDE" strokeWidth="0.0" text="CEP:" />
+            <Text layoutX="170.0" layoutY="172.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Logradouro:" />
+            <Text layoutX="170.0" layoutY="229.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Loteamento:" />
+            <Text layoutX="170.0" layoutY="286.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Estado:" />
+            <Text layoutX="170.0" layoutY="339.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Cidade:" />
+            <Text layoutX="354.0" layoutY="117.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Tipo sanguineo:" />
+            <TextField layoutX="354.0" layoutY="177.0" />
+            <Text layoutX="356.0" layoutY="171.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Tipo de alergia:" />
+            <TextField layoutX="354.0" layoutY="234.0" />
+            <Text layoutX="356.0" layoutY="229.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Doenças pré-existentes:" />
+            <TextField layoutX="357.0" layoutY="289.0" />
+            <Text layoutX="358.0" layoutY="285.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Medicamento de uso continuo:" />
+            <TextField layoutX="360.0" layoutY="342.0" />
+            <Text layoutX="361.0" layoutY="338.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Complemento adicional:" />
+            <ImageView fitHeight="110.0" fitWidth="113.0" layoutX="27.0" layoutY="49.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../../../istockphoto-1162440985-612x612-removebg-preview.png" />
+               </image>
+            </ImageView>
+         </children></AnchorPane>
+   </children>
+</VBox>

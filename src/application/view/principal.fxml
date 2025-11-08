@@ -18,9 +18,9 @@
           </Menu>
           <Menu mnemonicParsing="false" text="Cadastros">
             <items>
-              <MenuItem mnemonicParsing="false" onAction="#abrirCadastro" text="Cientes" />
-                  <MenuItem mnemonicParsing="false" text="Funcionários" />
-                  <MenuItem mnemonicParsing="false" text="Produtos" />
+              <MenuItem mnemonicParsing="false" onAction="#abrirTela_Atualizar" text="Atualizar Cadastro" />
+                  <MenuItem mnemonicParsing="false" onAction="#abrirUsuarios" text="Usuário" />
+                  <MenuItem mnemonicParsing="false" onAction="#abrirTela_Click_Aqui" text="Emergência" />
             </items>
           </Menu>
         </menus>
